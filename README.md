@@ -6,6 +6,8 @@ The Lithuanian name day calendar as a relation: ask for the names of a day, the 
 ?- pack_install(lt_namedays).
 ?- use_module(library(lt_namedays)).
 ?- nameday(6, 24, Name).
+Name = 'Eiviltas' ;
+Name = 'Janina' ;
 Name = 'Jonas' ;  ...
 ?- name_dates(jonas, Dates).
 ```
